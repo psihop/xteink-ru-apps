@@ -8,8 +8,8 @@
       "description": "Русский офлайн-менеджер задач и покупок: база слов с алфавитом, архив, импорт списков с ПК и экран блокировки.",
       "devices": ["X4 Pro"],
       "category": "daily",
-      "package": "tasks.xtapp",
-      "icon": "icons/tasks.png",
+      "package": "tasks/tasks.xtapp",
+      "icon": "tasks/icon.png",
       "homepage": "https://github.com",
       "license": "MIT"
     }
