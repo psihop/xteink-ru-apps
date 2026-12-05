@@ -2,7 +2,7 @@
   "app_id": "calendar",
   "display_name": "Календарь",
   "version": "1.2.1",
-  "author": "omer-faruq",
+  "author": "vandizel",
   "description": "Локальный календарь и расписание на день.",
   "entry": "index.lua",
   "api": "2.26",
