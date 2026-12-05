@@ -12,6 +12,18 @@
       "icon": "tasks/icon.png",
       "homepage": "https://github.com",
       "license": "MIT"
+    },
+    {
+      "app_id": "calendar",
+      "name": "Календарь (Calendar RU)",
+      "version": "1.2.1",
+      "description": "Русский офлайн-календарь: режимы День, Неделя, Месяц и Список, импорт .ics и .txt дат с ПК и экран блокировки.",
+      "devices": ["X4 Pro"],
+      "category": "daily",
+      "package": "calendar/calendar.xtapp",
+      "icon": "calendar/icon.png",
+      "homepage": "https://github.com",
+      "license": "MIT"
     }
   ]
 }
