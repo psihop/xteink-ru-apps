@@ -1,0 +1,15 @@
+{
+  "app_id": "calendar",
+  "display_name": "Календарь",
+  "version": "1.2.1",
+  "author": "omer-faruq",
+  "description": "Локальный календарь и расписание на день.",
+  "entry": "index.lua",
+  "api": "2.26",
+  "permissions": [],
+  "lockscreen": {
+    "enabled": true,
+    "entry": "lockscreen.lua",
+    "interval_sec": 1800
+  }
+}
