@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "apps": [
+    {
+      "app_id": "tasks",
+      "name": "Задачи (Tasks RU)",
+      "version": "1.2.0",
+      "description": "Русский офлайн-менеджер задач и покупок: база слов с алфавитом, архив, импорт списков с ПК и экран блокировки.",
+      "devices": ["X4 Pro"],
+      "category": "daily",
+      "package": "tasks.xtapp",
+      "icon": "icons/tasks.png",
+      "homepage": "https://github.com",
+      "license": "MIT"
+    }
+  ]
+}
