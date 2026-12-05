@@ -1,0 +1,14 @@
+{
+  "app_id": "tasks",
+  "display_name": "Задачи",
+  "version": "1.3.1-ru",
+  "author": "omer-faruq",
+  "description": "Списки дел и покупок: отмечайте выполненное одним касанием, настраивайте повторяющиеся задачи и выводите нужный список на экран блокировки.",
+  "entry": "index.lua",
+  "api": "2.26",
+  "lockscreen": {
+    "enabled": true,
+    "entry": "lockscreen.lua",
+    "interval_sec": 3600
+  }
+}
