@@ -24,6 +24,18 @@
       "icon": "calendar/icon.png",
       "homepage": "https://github.com",
       "license": "MIT"
+    },
+    {
+      "app_id": "mangareader",
+      "name": "Манга (Manga Reader RU)",
+      "version": "1.0.0",
+      "description": "Офлайн-читалка манги и комиксов (.xtm): каталог по сериям и главам, альбомный режим 800×480, управление одной рукой и автопереход глав.",
+      "devices": ["X4 Pro"],
+      "category": "reading",
+      "package": "mangareader/mangareader.xtapp",
+      "icon": "mangareader/icon.png",
+      "homepage": "https://github.com",
+      "license": "MIT"
     }
   ]
 }
