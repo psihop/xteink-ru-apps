@@ -1,0 +1,10 @@
+{
+  "app_id": "mangareader",
+  "display_name": "Манга",
+  "version": "0.1.0",
+  "author": "xteink-ru",
+  "description": "Читалка манги (.xtm)",
+  "entry": "index.lua",
+  "api": "2.26",
+  "permissions": []
+}
