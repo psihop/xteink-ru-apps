@@ -2,6 +2,30 @@
   "format": 1,
   "apps": [
     {
+      "app_id": "fb2reader",
+      "name": "FB2 Reader",
+      "version": "1.0.0",
+      "description": "Полноценная офлайн-читалка FB2: потоковое чтение, авторы, оглавление, закладки, цитаты с переводом, сноски, KOSync, таймер авточтения и поворот экрана 0–270°.",
+      "devices": ["X4 Pro", "X4 Classic"],
+      "category": "reading",
+      "package": "fb2reader/fb2reader.xtapp",
+      "icon": "fb2reader/icon.png",
+      "homepage": "https://github.com",
+      "license": "MIT"
+    },
+    {
+      "app_id": "nonogram",
+      "name": "Японские кроссворды (Nonograms RU)",
+      "version": "1.0.2",
+      "description": "600 логических кроссвордов (5×5, 8×8, 10×10, 12×12): рисование линией, автозаполнение пустых клеток крестиками, быстрый отклик E-Ink и сохранение прогресса.",
+      "devices": ["X4 Pro", "X4 Classic"],
+      "category": "games",
+      "package": "nonogram/nonogram.xtapp",
+      "icon": "nonogram/icon.png",
+      "homepage": "https://github.com",
+      "license": "MIT"
+    },
+    {
       "app_id": "tasks",
       "name": "Задачи (Tasks RU)",
       "version": "1.2.0",
